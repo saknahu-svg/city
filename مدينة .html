@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المتوسطة والثانوية الأولى بالخويلدية | مدينة الوفاء</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+    background-color: #071913;
+    color: #f4f7f5;
+    line-height: 1.8;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  .top-nav {
+    background: rgba(5, 18, 13, 0.96);
+    border-bottom: 1px solid rgba(229, 196, 93, 0.3);
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+  }
+
+  .top-nav .brand {
+    color: #f0d77e;
+    font-weight: 700;
+    font-size: 1rem;
+  }
+
+  .top-nav .nav-links a {
+    color: #d6e3dc;
+    text-decoration: none;
+    margin-right: 18px;
+    font-size: 0.92rem;
+    transition: color 0.2s;
+  }
+
+  .top-nav .nav-links a:hover {
+    color: #f0d77e;
+  }
+
+  .hero {
+    position: relative;
+    background:
+      radial-gradient(circle at 50% 20%, rgba(229, 196, 93, 0.22), transparent 55%),
+      linear-gradient(180deg, #061812 0%, #0b2d21 60%, #071913 100%);
+    padding: 72px 20px 64px;
+    text-align: center;
+    border-bottom: 1px solid rgba(229, 196, 93, 0.28);
+  }
+
+  .hero-stars {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.25) 1px, transparent 1px);
+    background-size: 40px 40px;
+    opacity: 0.25;
+    pointer-events: none;
+  }
+
+  .school-pill {
+    display: inline-block;
+    background: rgba(229, 196, 93, 0.14);
+    border: 1px solid rgba(229, 196, 93, 0.5);
+    color: #f4df8d;
+    padding: 6px 22px;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+    position: relative;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 12px;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.5);
+    position: relative;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+    color: #d6e4dd;
+    max-width: 650px;
+    margin: 0 auto 24px;
+    position: relative;
+  }
+
+  .credits-strip {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    background: rgba(7, 25, 19, 0.8);
+    border: 1px solid rgba(229, 196, 93, 0.35);
+    padding: 10px 22px;
+    border-radius: 16px;
+    margin-bottom: 28px;
+    position: relative;
+    font-size: 0.96rem;
+    color: #e6f0ea;
+  }
+
+  .credits-strip span strong {
+    color: #f4df8d;
+  }
+
+  .gold-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #ebd072 0%, #b88a24 100%);
+    color: #061811;
+    font-weight: 800;
+    font-size: 1.05rem;
+    padding: 13px 36px;
+    border-radius: 999px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 26px rgba(212, 175, 55, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+  }
+
+  .gold-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(212, 175, 55, 0.45);
+  }
+
+  .container {
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 46px 20px 70px;
+  }
+
+  .gate-section {
+    background: linear-gradient(165deg, #0f3a2b 0%, #092319 100%);
+    border: 1px solid rgba(229, 196, 93, 0.4);
+    border-radius: 24px;
+    padding: 44px 28px;
+    text-align: center;
+    margin-bottom: 54px;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.4);
+  }
+
+  .arch-icon {
+    width: 72px;
+    height: 86px;
+    margin: 0 auto 16px;
+    background: linear-gradient(180deg, #f0d77e 0%, #cfa43b 100%);
+    border-radius: 36px 36px 12px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #082017;
+    font-size: 2rem;
+    box-shadow: 0 8px 20px rgba(229, 196, 93, 0.25);
+  }
+
+  .gate-school {
+    color: #f0d77e;
+    font-weight: 700;
+    font-size: 1.12rem;
+    margin-bottom: 8px;
+  }
+
+  .gate-section h2 {
+    font-size: 2rem;
+    color: #ffffff;
+    margin-bottom: 16px;
+  }
+
+  .gate-section p {
+    color: #d8e5de;
+    max-width: 640px;
+    margin: 0 auto 10px;
+    font-size: 1.08rem;
+  }
+
+  .divider-banner {
+    margin: 28px 0 22px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(229, 196, 93, 0.25);
+    color: #f0d77e;
+    font-weight: 700;
+    font-size: 1.15rem;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .section-header h2 {
+    font-size: 1.85rem;
+    color: #ffffff;
+    margin-bottom: 6px;
+  }
+
+  .section-header p {
+    color: #b7cbc0;
+    font-size: 1rem;
+  }
+
+  .progress-wrap {
+    max-width: 480px;
+    margin: 0 auto 28px;
+    text-align: center;
+  }
+
+  .progress-bar {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 8px;
+  }
+
+  .progress-fill {
+    height: 100%;
+    width: 11.1%;
+    background: linear-gradient(90deg, #cfa43b, #f4df8d);
+    transition: width 0.3s ease;
+  }
+
+  .progress-text {
+    font-size: 0.88rem;
+    color: #e5c45d;
+  }
+
+  .landmarks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 18px;
+    margin-bottom: 48px;
+  }
+
+  .card {
+    background: #0d2f23;
+    border: 1px solid rgba(229, 196, 93, 0.25);
+    border-radius: 18px;
+    padding: 24px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    position: relative;
+  }
+
+  .card:hover, .card.visited {
+    border-color: rgba(229, 196, 93, 0.75);
+    background: #123c2d;
+    transform: translateY(-3px);
+  }
+
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+
+  .badge-num {
+    background: rgba(229, 196, 93, 0.18);
+    color: #f4df8d;
+    padding: 3px 12px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+
+  .check-mark {
+    color: #6ee7b7;
+    font-size: 0.85rem;
+    font-weight: 700;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+
+  .card.visited .check-mark {
+    opacity: 1;
+  }
+
+  .card h3 {
+    color: #ffffff;
+    font-size: 1.22rem;
+    margin-bottom: 8px;
+  }
+
+  .card p {
+    color: #cde0d6;
+    font-size: 0.95rem;
+  }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(3, 12, 9, 0.84);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 200;
+    backdrop-filter: blur(5px);
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+  }
+
+  .modal-box {
+    background: linear-gradient(165deg, #103b2c 0%, #082017 100%);
+    border: 1px solid #e5c45d;
+    border-radius: 22px;
+    max-width: 580px;
+    width: 100%;
+    padding: 32px 26px;
+    text-align: center;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    animation: popIn 0.22s ease;
+  }
+
+  @keyframes popIn {
+    from { transform: scale(0.94); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+
+  .modal-tag {
+    display: inline-block;
+    background: rgba(229, 196, 93, 0.18);
+    color: #f4df8d;
+    padding: 4px 14px;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .modal-box h3 {
+    font-size: 1.65rem;
+    color: #ffffff;
+    margin-bottom: 14px;
+  }
+
+  .modal-box p {
+    color: #e3eee8;
+    font-size: 1.06rem;
+    margin-bottom: 24px;
+  }
+
+  .modal-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .secondary-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 10px 24px;
+    border-radius: 999px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .secondary-btn:hover {
+    background: rgba(255, 255, 255, 0.18);
+  }
+
+  /* Pledge Section */
+  .pledge-box {
+    background: #0a261c;
+    border: 1px solid rgba(229, 196, 93, 0.35);
+    border-radius: 22px;
+    padding: 34px 24px;
+    text-align: center;
+  }
+
+  .pledge-box h3 {
+    color: #f4df8d;
+    font-size: 1.45rem;
+    margin-bottom: 10px;
+  }
+
+  .pledge-box p {
+    color: #d3e2da;
+    margin-bottom: 18px;
+  }
+
+  .pledge-input-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    max-width: 520px;
+    margin: 0 auto 18px;
+  }
+
+  .pledge-input-group input {
+    flex: 1;
+    min-width: 220px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(229, 196, 93, 0.45);
+    background: #061812;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.98rem;
+    outline: none;
+  }
+
+  .pledge-messages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 14px;
+  }
+
+  .pledge-chip {
+    background: rgba(229, 196, 93, 0.12);
+    border: 1px solid rgba(229, 196, 93, 0.32);
+    color: #f3e4a8;
+    padding: 7px 16px;
+    border-radius: 999px;
+    font-size: 0.92rem;
+  }
+
+  footer {
+    text-align: center;
+    padding: 32px 20px 44px;
+    border-top: 1px solid rgba(229, 196, 93, 0.25);
+    background: #05130e;
+    color: #b7cbc0;
+    font-size: 0.98rem;
+  }
+
+  footer strong {
+    color: #f4df8d;
+  }
+
+  .footer-credits {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    color: #e6f0ea;
+    font-size: 0.96rem;
+  }
+</style>
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="brand">المتوسطة والثانوية الأولى بالخويلدية | مدينة الوفاء</div>
+    <div class="nav-links">
+      <a href="#gate">بوابة العز</a>
+      <a href="#landmarks">المعالم التسعة</a>
+      <a href="#pledge">ميثاق الوفاء</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-stars"></div>
+    <div class="school-pill">المتوسطة والثانوية الأولى بالخويلدية</div>
+    <h1>مدينة الوفاء</h1>
+    <p>تسعة معالم… تسع حكايات… ووطن واحد.<br>وطن لا ينطفئ… ووفاء لا ينتهي. 💚</p>
+    <div>
+      <div class="credits-strip">
+        <span><strong>إعداد المعلمة:</strong> حليمه آل عيد</span>
+        <span>•</span>
+        <span><strong>مديرة المدرسة:</strong> فرح الصافي</span>
+      </div>
+    </div>
+    <a href="#gate" class="gold-btn">اعبر بوابة العز</a>
+  </header>
+
+  <main class="container">
+    <section id="gate" class="gate-section">
+      <div class="arch-icon">✦</div>
+      <div class="gate-school">المتوسطة والثانوية الأولى بالخويلدية</div>
+      <h2>وطن لا ينطفئ… ووفاء لا ينتهي</h2>
+      <p>هناك من يسهر لننام بأمان…</p>
+      <p>ومن يبذل الغالي ليبقى وطننا عزيزاً.</p>
+      <p>واليوم، نفتح للوفاء أبوابه.</p>
+      <div class="divider-banner">✦ رحلة وطنية من الامتنان إلى العطاء ✦</div>
+      <a href="#landmarks" class="gold-btn">اكتشف مدينة الوفاء</a>
+    </section>
+
+    <section id="landmarks">
+      <div class="section-header">
+        <h2>تسعة معالم… تسع حكايات… ووطن واحد</h2>
+        <p>اضغطي على كل معلم لفتح نافذة الحكاية واستكمال رحلتكِ في مدينة الوفاء</p>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="progress-text" id="progressText">تم استكشاف 1 من 9 معالم</div>
+      </div>
+
+      <div class="landmarks-grid" id="landmarksGrid"></div>
+    </section>
+
+    <section id="pledge" class="pledge-box">
+      <h3>💚 سطّري كلمة وفاء باسمكِ</h3>
+      <p>اكتبي اسمكِ أو عبارة وفاء للوطن لتُضاف إلى لوحة شرف المتوسطة والثانوية الأولى بالخويلدية</p>
+      <div class="pledge-input-group">
+        <input type="text" id="pledgeInput" placeholder="مثال: نورة — دمتَ شامخاً يا وطني">
+        <button class="gold-btn" onclick="addPledge()">إضافة للوحة</button>
+      </div>
+      <div class="pledge-messages" id="pledgeMessages">
+        <span class="pledge-chip">طالبات المتوسطة والثانوية الأولى بالخويلدية 💚 وطني هوية واعتزاز</span>
+        <span class="pledge-chip">منسوبات المدرسة ✨ وفاءٌ يتجدد وعطاءٌ لا ينتهي</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>المتوسطة والثانوية الأولى بالخويلدية</strong> | مدينة الوفاء</p>
+    <div class="footer-credits">
+      <span><strong>إعداد المعلمة:</strong> حليمه آل عيد</span>
+      <span>|</span>
+      <span><strong>مديرة المدرسة:</strong> فرح الصافي</span>
+    </div>
+    <p style="margin-top:8px;">تسعة معالم… تسع حكايات… ووطن واحد. وطن لا ينطفئ… ووفاء لا ينتهي. 💚</p>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="storyModal" onclick="closeModalOnBackdrop(event)">
+    <div class="modal-box">
+      <span class="modal-tag" id="modalTag">المعلم ١ من ٩</span>
+      <h3 id="modalTitle">عنوان المعلم</h3>
+      <p id="modalBody">نص الحكاية</p>
+      <div class="modal-actions">
+        <button class="secondary-btn" onclick="prevStory()">السابق</button>
+        <button class="gold-btn" onclick="nextStory()">المعلم التالي</button>
+        <button class="secondary-btn" onclick="closeModal()">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const stories = [
+      {
+        num: "١",
+        title: "بوابة العز والانتماء",
+        short: "بداية الرحلة الوطنية من رحاب مدرستنا نحو آفاق الفخر والولاء.",
+        full: "من هنا تبدأ خطواتنا الأولى في مدينة الوفاء؛ حيث يلتقي اعتزاز طالبات ومنسوبات المتوسطة والثانوية الأولى بالخويلدية بتاريخ وطنٍ راسخٍ ومستقبلٍ طموح لا يعرف المستحيل."
+      },
+      {
+        num: "٢",
+        title: "واحة التضحية والفداء",
+        short: "وقفة إجلال وامتنان لحماة الوطن الساهرين على أمنه واستقراره.",
+        full: "تحية تقدير وامتنان لكل من يسهر لننام بأمان، ويبذل الغالي والنفيس ليظل علم المملكة خفاقاً وسماؤها آمنة مطمئنة."
+      },
+      {
+        num: "٣",
+        title: "منارة العلم والمعرفة",
+        short: "بالعلم نبني العقول ونصنع جيلاً يخدم وطنه بكل إخلاص.",
+        full: "في فصول المتوسطة والثانوية الأولى بالخويلدية نصنع بالعلم والاجتهاد لبناتٍ متينة تسهم في رفعة الوطن وتقدمه بين الأمم."
+      },
+      {
+        num: "٤",
+        title: "ساحة العطاء والمسؤولية",
+        short: "الانتماء الحقيقي يُترجم إلى مبادرات وإنجازات تخدم المجتمع.",
+        full: "الوفاء الحقيقي فعلٌ يومي؛ مبادرات تطوعية، وانضباط، وحرصٌ صادق على خدمة المجتمع بروح الفريق الواحد."
+      },
+      {
+        num: "٥",
+        title: "حديقة القيم والهوية",
+        short: "جذورنا الأصيلة وقيمنا النبيلة هي الزاد الذي يضيء دروبنا.",
+        full: "نعتز بديننا وهويتنا وتراثنا الأصيل، ونحمل قيم التسامح والوفاء جيلاً بعد جيل."
+      },
+      {
+        num: "٦",
+        title: "ممر الطموح والرؤية",
+        short: "خطى واثقة نحو مستقبل مزدهر يصنعه أبناء وبنات الوطن.",
+        full: "ننظر إلى الغد بعين التفاؤل والابتكار، لنكون شريكاتٍ فاعلات في تحقيق تطلعات وطننا الطموح."
+      },
+      {
+        num: "٧",
+        title: "ركن الإبداع والمواهب",
+        short: "مساحة تتفتح فيها إبداعات الطالبات تعبيراً عن حب الوطن.",
+        full: "هنا تتألق أفكار طالباتنا ومواهبهن في الكلمة والرسم والتقنية، ليرسمن لوحة وفاء نابضة بالحياة."
+      },
+      {
+        num: "٨",
+        title: "ميثاق الشكر والامتنان",
+        short: "وفاءٌ لكل يدٍ علّمت وربّت وغرست حب الوطن في النفوس.",
+        full: "نحفظ الجميل لكل معلمة ومربية وأسرة غرست فينا معنى الانتماء الصادق والعمل المخلص."
+      },
+      {
+        num: "٩",
+        title: "أفق الوطن الواحد",
+        short: "تتعدد الحكايات ويبقى العهد واحداً: وطن لا ينطفئ ووفاء لا ينتهي.",
+        full: "في ختام جولتنا بين معالم مدينة الوفاء، نجدد العهد أن تبقى قلوبنا نابضة بحب الوطن: وطنٌ لا ينطفئ، ووفاءٌ لا ينتهي. 💚"
+      }
+    ];
+
+    const visited = new Set([0]);
+    let currentIndex = 0;
+
+    function renderGrid() {
+      const grid = document.getElementById("landmarksGrid");
+      grid.innerHTML = "";
+      stories.forEach((item, index) => {
+        const card = document.createElement("div");
+        card.className = "card" + (visited.has(index) ? " visited" : "");
+        card.innerHTML = `
+          <div class="card-top">
+            <span class="badge-num">المعلم ${item.num}</span>
+            <span class="check-mark">✓ تمت الزيارة</span>
+          </div>
+          <h3>${item.title}</h3>
+          <p>${item.short}</p>
+        `;
+        card.onclick = () => openModal(index);
+        grid.appendChild(card);
+      });
+
+      const pct = Math.round((visited.size / stories.length) * 100);
+      document.getElementById("progressFill").style.width = pct + "%";
+      document.getElementById("progressText").textContent = `تم استكشاف ${visited.size} من ${stories.length} معالم`;
+    }
+
+    function openModal(index) {
+      currentIndex = index;
+      visited.add(index);
+      renderGrid();
+      const item = stories[index];
+      document.getElementById("modalTag").textContent = `المعلم ${item.num} من ٩`;
+      document.getElementById("modalTitle").textContent = item.title;
+      document.getElementById("modalBody").textContent = item.full;
+      document.getElementById("storyModal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("storyModal").classList.remove("open");
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target.id === "storyModal") closeModal();
+    }
+
+    function nextStory() {
+      openModal((currentIndex + 1) % stories.length);
+    }
+
+    function prevStory() {
+      openModal((currentIndex - 1 + stories.length) % stories.length);
+    }
+
+    function addPledge() {
+      const input = document.getElementById("pledgeInput");
+      const val = input.value.trim();
+      if (!val) return;
+      const chip = document.createElement("span");
+      chip.className = "pledge-chip";
+      chip.textContent = val + " 💚";
+      document.getElementById("pledgeMessages").prepend(chip);
+      input.value = "";
+    }
+
+    renderGrid();
+  </script>
+</body>
+</html>
